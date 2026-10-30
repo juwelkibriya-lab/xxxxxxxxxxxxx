@@ -1,7 +1,7 @@
 const axios = require("axios");
 const fs = require("fs");
 
-const apiUrl = "https://api.nixhost.top/aryan/gemini";
+const apiUrl = "https://mr-juwel-f9fh.onrender.com/gemini";
 const dbPath = __dirname + "/gemini_db.json";
 
 function loadDB() {
