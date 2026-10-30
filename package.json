@@ -1,146 +1,57 @@
-[
-    {
-        "key": "dbln",
-        "value": "%7B%2261595216796810%22%3A%225ulu3AMl%22%2C%2261595405260117%22%3A%22sEODankj%22%2C%2261596088433008%22%3A%22rWxdGKNF%22%7D",
-        "domain": "facebook.com",
-        "path": "/login/device-based/",
-        "hostOnly": false,
-        "creation": "2026-10-30T15:21:24.580Z",
-        "lastAccessed": "2026-10-30T15:21:24.580Z"
-    },
-    {
-        "key": "datr",
-        "value": "5GXQarfNumcsTD-Lng5_Ajtd",
-        "domain": "facebook.com",
-        "path": "/",
-        "hostOnly": false,
-        "creation": "2026-10-30T15:21:24.580Z",
-        "lastAccessed": "2026-10-30T15:21:24.580Z"
-    },
-    {
-        "key": "sb",
-        "value": "5GXQapET6qKeyXTV6mhNcLiu",
-        "domain": "facebook.com",
-        "path": "/",
-        "hostOnly": false,
-        "creation": "2026-10-30T15:21:24.580Z",
-        "lastAccessed": "2026-10-30T15:21:24.580Z"
-    },
-    {
-        "key": "dpr",
-        "value": "1.7000000476837158",
-        "domain": "facebook.com",
-        "path": "/",
-        "hostOnly": false,
-        "creation": "2026-10-30T15:21:24.580Z",
-        "lastAccessed": "2026-10-30T15:21:24.580Z"
-    },
-    {
-        "key": "vpd",
-        "value": "v1%3B815x423x1.7000000476837158",
-        "domain": "facebook.com",
-        "path": "/",
-        "hostOnly": false,
-        "creation": "2026-10-30T15:21:24.580Z",
-        "lastAccessed": "2026-10-30T15:21:24.580Z"
-    },
-    {
-        "key": "ps_l",
-        "value": "1",
-        "domain": "facebook.com",
-        "path": "/",
-        "hostOnly": false,
-        "creation": "2026-10-30T15:21:24.580Z",
-        "lastAccessed": "2026-10-30T15:21:24.580Z"
-    },
-    {
-        "key": "ps_n",
-        "value": "1",
-        "domain": "facebook.com",
-        "path": "/",
-        "hostOnly": false,
-        "creation": "2026-10-30T15:21:24.580Z",
-        "lastAccessed": "2026-10-30T15:21:24.580Z"
-    },
-    {
-        "key": "pas",
-        "value": "61595461558547%3AMZQD6X3mas%2C61595216796810%3AVqejAjqQEz%2C61595405260117%3ATABJKbCUZG%2C61596088433008%3ARhKBL5yYt6",
-        "domain": "facebook.com",
-        "path": "/",
-        "hostOnly": false,
-        "creation": "2026-10-30T15:21:24.580Z",
-        "lastAccessed": "2026-10-30T15:21:24.580Z"
-    },
-    {
-        "key": "locale",
-        "value": "en_US",
-        "domain": "facebook.com",
-        "path": "/",
-        "hostOnly": false,
-        "creation": "2026-10-30T15:21:24.580Z",
-        "lastAccessed": "2026-10-30T15:21:24.580Z"
-    },
-    {
-        "key": "m_pixel_ratio",
-        "value": "1.7000000476837158",
-        "domain": "facebook.com",
-        "path": "/",
-        "hostOnly": false,
-        "creation": "2026-10-30T15:21:24.580Z",
-        "lastAccessed": "2026-10-30T15:21:24.580Z"
-    },
-    {
-        "key": "wd",
-        "value": "424x944",
-        "domain": "facebook.com",
-        "path": "/",
-        "hostOnly": false,
-        "creation": "2026-10-30T15:21:24.580Z",
-        "lastAccessed": "2026-10-30T15:21:24.580Z"
-    },
-    {
-        "key": "c_user",
-        "value": "61595405260117",
-        "domain": "facebook.com",
-        "path": "/",
-        "hostOnly": false,
-        "creation": "2026-10-30T15:21:24.580Z",
-        "lastAccessed": "2026-10-30T15:21:24.580Z"
-    },
-    {
-        "key": "xs",
-        "value": "10%3A_UqCgE0LYo4jHw%3A2%3A1793373672%3A-1%3A-1",
-        "domain": "facebook.com",
-        "path": "/",
-        "hostOnly": false,
-        "creation": "2026-10-30T15:21:24.580Z",
-        "lastAccessed": "2026-10-30T15:21:24.580Z"
-    },
-    {
-        "key": "fr",
-        "value": "1XzooRSSuUEZnOcMs.AWdjUrfg0_TwjEk5LSqQPMvvhfcoOG5jyUScDGCA2SjFmlGh2oM.Bq4X5g..AAA.0.0.Bq5LXp.AWeN7BnOJLGl_SX3h12nq-U0_eU",
-        "domain": "facebook.com",
-        "path": "/",
-        "hostOnly": false,
-        "creation": "2026-10-30T15:21:24.580Z",
-        "lastAccessed": "2026-10-30T15:21:24.580Z"
-    },
-    {
-        "key": "fbl_st",
-        "value": "100630648%3BT%3A29889561",
-        "domain": "facebook.com",
-        "path": "/",
-        "hostOnly": false,
-        "creation": "2026-10-30T15:21:24.580Z",
-        "lastAccessed": "2026-10-30T15:21:24.580Z"
-    },
-    {
-        "key": "wl_cbv",
-        "value": "v2%3Bclient_version%3A3339%3Btimestamp%3A1793373674",
-        "domain": "facebook.com",
-        "path": "/",
-        "hostOnly": false,
-        "creation": "2026-10-30T15:21:24.580Z",
-        "lastAccessed": "2026-10-30T15:21:24.580Z"
-    }
-]
+{
+  "name": "mirai-goat-mix-mix",
+  "version": "3.0.0",
+  "description": "MIRAI + GoatBot hybrid Messenger bot - runs Mirai AND GoatBot commands/events side by side. Based on Mirai (乛 M𝆠፝֟R ཐི༏ཋྀ JU𝆠፝֟W𝆠፝֟ELꜛཐི༏ཋྀ࿐).",
+  "main": "Juwel.js",
+  "engines": {
+    "node": "22.x",
+    "npm": ">=10.0.0 <13.0.0"
+  },
+  "scripts": {
+    "start": "node Juwel.js",
+    "login": "node login"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GOAT-MIRAI-MIX/MR-JUWEL.git"
+  },
+  "keywords": [
+    "bot",
+    "facebook",
+    "juwelproject",
+    "messenger",
+    "javascript",
+    "JUWEL",
+    "mirai",
+    "goat",
+    "goat mirai mix bot"
+  ],
+  "author": "乛 M𝆠፝֟R ཐི༏ཋྀ JU𝆠፝֟W𝆠፝֟ELꜛཐི༏ཋྀ࿐",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/GOAT-MIRAI-MIX/MR-JUWEL/issues"
+  },
+  "homepage": "https://github.com/GOAT-MIRAI-MIX/MR-JUWEL#readme",
+  "dependencies": {
+    "@miraipr0ject/assets": "^1.0.9",
+    "axios": "^1.6.0",
+    "canvas": "^3.2.0",
+    "chalk": "^4.1.2",
+    "express": "^4.19.2",
+    "form-data": "^4.0.0",
+    "fs-extra": "^11.2.0",
+    "image-downloader": "^4.3.0",
+    "moment": "^2.29.4",
+    "moment-timezone": "^0.5.43",
+    "mr-juwel-fca": "1.0.6",
+    "node-schedule": "^2.1.1",
+    "request": "^2.88.2",
+    "sequelize": "^6.21.4",
+    "shaon-videos-downloader": "^1.0.1",
+    "sqlite3": "^5.1.7",
+    "string-similarity": "^4.0.4",
+    "yt-search": "^2.10.4",
+    "ytdl-core": "^4.11.2",
+    "youtube-search-api": "^2.0.1"
+  }
+}
