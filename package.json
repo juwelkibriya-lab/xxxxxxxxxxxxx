@@ -1,0 +1,19 @@
+{
+  "name": "my-tg-bot",
+  "version": "1.0.0",
+  "description": "Modular Telegram bot (Telegraf) \u2014 commands, events, moderation, JSON database",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "telegraf": "^4.16.3"
+  },
+  "license": "MIT",
+  "optionalDependencies": {
+    "mongodb": "^6.8.0"
+  }
+}

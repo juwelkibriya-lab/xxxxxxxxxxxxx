@@ -1,0 +1,52 @@
+{
+  "bot": {
+    "name": "MY BOT",
+    "token": "YOUR_BOT_TOKEN_HERE",
+    "prefix": "/",
+    "timezone": "Asia/Dhaka"
+  },
+  "owner": { "id": "YOUR_TELEGRAM_ID" },
+  "admins": [],
+  "settings": {
+    "ignoreOldMessages": true,
+    "adminOnly": false,
+    "maintenance": false,
+    "allowPrivate": true,
+    "maxWarns": 3,
+    "expPerMessage": 5,
+    "levelUpNotice": false,
+    "commandSuggestions": true,
+    "logCommands": false,
+    "botStartNotification": false,
+    "disabledCommands": [],
+    "disabledEvents": [],
+    "antiSpam": { "maxMessages": 6, "perSeconds": 8, "muteSeconds": 300 }
+  },
+  "ai": {
+    "apiKey": "",
+    "baseUrl": "https://api.openai.com/v1",
+    "model": "gpt-4o-mini",
+    "systemPrompt": "You are a helpful, concise assistant inside a Telegram bot. Answer in the user's language.",
+    "maxHistory": 6,
+    "maxTokens": 600
+  },
+  "downloader": {
+    "enable": true,
+    "bin": "yt-dlp",
+    "maxSizeMB": 49,
+    "timeoutSec": 120,
+    "maxConcurrent": 2
+  },
+  "dashboard": {
+    "enable": false,
+    "password": "",
+    "cookieHours": 12
+  },
+  "database": {
+    "type": "json",
+    "file": "./data/db.json",
+    "mongodbUri": "",
+    "mongodbName": "mytgbot"
+  },
+  "server": { "enable": true, "port": 3000 }
+}
