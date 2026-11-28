@@ -1,67 +1,57 @@
-# MY-TG-BOT v3 — Telegram বট (Node.js + Telegraf)
+<p align="center">
+  <img src="assets/juwel-photo-float.svg" alt="MR JUWEL" width="100%"/>
+</p>
 
-৪৮টা কমান্ড · ওয়েব ড্যাশবোর্ড · MongoDB সাপোর্ট · AI চ্যাট · ভিডিও/অডিও ডাউনলোড · Railway/Render ফাইল
+<h1 align="center">🤖 MR JUWEL — Telegram Bot</h1>
 
-## ১. দ্রুত চালু (যেকোনো জায়গায়)
-1. BotFather থেকে টোকেন নাও, আর নিজের Telegram ID জানো।
-2. ভেরিয়েবল সেট করো (হোস্টিংয়ে Variables ট্যাবে, লোকালে `.env` ফাইলে — `.env.example` দেখো):
-   - `BOT_TOKEN` — বটের টোকেন (**বাধ্যতামূলক**)
-   - `OWNER_ID` — তোমার Telegram ID (**বাধ্যতামূলক**, না দিলে অ্যাডমিন কমান্ড চলবে না)
-3. `npm install` তারপর `npm start`
-4. গ্রুপে বটকে অ্যাডমিন বানাও (Delete messages, Ban users, Pin messages)।
+<p align="center"><b>✅ 24/7 Running &nbsp;|&nbsp; ⚡ Prefix & No-Prefix Commands &nbsp;|&nbsp; 📢 বিডি বট টিম (BD Bot Team)</b></p>
 
-> টোকেন কখনো GitHub-এ `config.json`-এ লিখে তুলো না। শুধু Variables-এ দাও।
+---
 
-## ২. Railway
-1. কোডের ফাইলগুলো (জিপ **এক্সট্র্যাক্ট করে**) GitHub রিপোর একদম উপরের লেভেলে রাখো: `package.json`, `index.js`, `Dockerfile` ...
-2. Railway → New Project → Deploy from GitHub repo।
-3. Variables-এ `BOT_TOKEN`, `OWNER_ID` দাও।
-4. Deployments → View logs-এ দেখো: `Logged in as @তোমার_বট` আর `... is running`।
-- রিপোতে `Dockerfile` থাকলে Railway সেটাই ব্যবহার করে (এতে yt-dlp + ffmpeg ইনস্টল হয়, ভিডিও/অডিও ডাউনলোডের জন্য)। ডাউনলোড না চাইলে `Dockerfile` মুছে দিলে Railway নিজে Node ধরে নেবে।
-- `railway.json` এ health check `/health` আছে।
+<h2 align="center">⚙️ কিভাবে কাজ করে</h2>
 
-## ৩. Render
-- New → Blueprint → রিপো সিলেক্ট করলে `render.yaml` থেকে সব সেট হবে। Variables-এ `BOT_TOKEN`, `OWNER_ID` দাও।
-- ফ্রি প্ল্যানে কিছুক্ষণ রিকোয়েস্ট না এলে ঘুমিয়ে যায়: UptimeRobot দিয়ে `https://তোমার-সার্ভিস.onrender.com/health` প্রতি ৫ মিনিটে পিং করাও।
+- 💬 **সবাই ব্যবহার করতে পারবে:** পারমিশন `0` কমান্ড গ্রুপ ও ইনবক্সে সবার জন্য।
+- 🛡 **গ্রুপ অ্যাডমিন:** পারমিশন `1` কমান্ড (pin, mute, warn, purge…) শুধু গ্রুপ অ্যাডমিনের।
+- 👑 **বট অ্যাডমিন:** পারমিশন `2/3` কমান্ড শুধু `token.json`-এর `JUWEL_UID` (বট-অ্যাডমিন)-এর। অন্য কেউ দিলে বস-নোটিশ আসে।
+- ⌨️ **প্রিফিক্স সহ বা ছাড়া** — দুভাবেই কমান্ড চলে (`/help` বা `help`)।
+- ↩️ **রিপ্লাই = মেনশন:** কারো মেসেজে রিপ্লাই করে কমান্ড দিলেই তাকে টার্গেট ধরা হয়।
+- 🗣 **বেবি চ্যাট:** "বট", "baby", "জান" লিখলে বট উত্তর দেয় (গ্রুপে বটকে অ্যাডমিন করলে সবার লেখা দেখে)।
+- 🦵 **রিঅ্যাক্ট:** বস 🦵 দিলে কিক/লিভ; ❌ 🤬 😡 দিলে মেসেজ আনসেন্ড।
+- 🔇 **solo:** `allbot stop` / `allbot on` / `allbot setmaster` — একাধিক বটের মধ্যে একটাকে চালু রাখা।
+- 📖 **help:** প্রতি পেজে ১২০টা কমান্ড; পেজ নম্বর রিপ্লাই করলে একই মেসেজ এডিট হয়।
+- 👋 **ওয়েলকাম:** নতুন সদস্যের প্রোফাইল ছবি, মেম্বার সংখ্যা, কে অ্যাড করেছে/লিংকে এসেছে — সব দেখায়।
+- ♻️ **আপটাইম:** ৬ ঘণ্টার রিস্টার্টেও আপটাইম বজায় থাকে।
 
-## ৪. ডাটা হারানো ঠেকাতে MongoDB (ফ্রি Atlas)
-Railway/Render-এ রিডিপ্লয়ে `data/db.json` মুছে যায় (ওয়ার্নিং, ব্যান, গ্রুপ সেটিং হারায়)। সমাধান:
-1. mongodb.com/atlas → ফ্রি ক্লাস্টার → Database Access এ ইউজার+পাসওয়ার্ড → Network Access এ `0.0.0.0/0` অ্যালাউ।
-2. Connect → Drivers থেকে URI কপি করে Variables-এ দাও: `MONGODB_URI=mongodb+srv://...`
-3. রিস্টার্ট দিলেই লগে `Database: mongodb` দেখাবে। আর কিছু বদলাতে হবে না।
+---
 
-## ৫. ওয়েব ড্যাশবোর্ড
-- Variables-এ `DASHBOARD_PASSWORD=একটা-লম্বা-পাসওয়ার্ড` দিলে চালু হয় (পাসওয়ার্ড ছাড়া কখনো চালু হয় না)।
-- Railway: Settings → Networking → Generate Domain, তারপর সেই লিংকে যাও। Render: সার্ভিসের লিংকে।
-- যা পাবে: স্ট্যাটস, গ্রুপ/ইউজার লিস্ট, কমান্ড চালু/বন্ধ, সেটিংস (maintenance, adminOnly...), সব গ্রুপে ব্রডকাস্ট, বট-ব্যান।
-- নিরাপত্তা: পাসওয়ার্ড ভুল ৫ বার দিলে ১ মিনিট ব্লক, HttpOnly কুকি, JSON-only POST।
+<h2 align="center">👤 ADMIN INFO</h2>
 
-## ৬. AI ও ডাউনলোডার
-- `/ai` এর জন্য `AI_API_KEY` লাগে (OpenAI-কম্প্যাটিবল যেকোনো সার্ভিস: OpenAI, OpenRouter, Groq...)। অন্য সার্ভিসের জন্য `AI_BASE_URL`, `AI_MODEL` দাও।
-- `/video`, `/audio`: লিংক বা সার্চ লেখা দিলে চলে। সীমা ৪৯ MB (Telegram বটের লিমিট)। সার্ভারে yt-dlp না থাকলে বট জানিয়ে দেয়।
-- সংশ্লিষ্ট প্ল্যাটফর্মের নিয়ম ও কপিরাইট মানা তোমার দায়িত্ব।
-
-## ৭. কমান্ড (৪৮টা)
-- **সিস্টেম:** start, help, prefix (prefix ছাড়াই চলে), ping, feedback
-- **ইনফো:** uid, info, gcinfo, stats, rank
-- **মডারেশন (গ্রুপ অ্যাডমিন):** kick, ban, unban, mute [10m|2h|1d], unmute, warn (৩ বারে অটো কিক), warnings, clearwarn, antilink, antispam, del, purge, pin
-- **গ্রুপ সেটিং:** welcome on/off/set/reset, goodbye on/off, setprefix
-- **টুলস:** calc, weather, time, qr
-- **AI:** ai (রিপ্লাই করে বা `/ai reset`)
-- **ডাউনলোড:** video, audio
-- **ফান/গেম:** dice, coin, choose, guess, rps, slot, tictactoe, trivia, ship
-- **বট অ্যাডমিন:** admin add/remove/list, botban, botunban, broadcast, reload, maintenance
-
-## ৮. config.json এর সেটিংস
-`settings`: ignoreOldMessages, adminOnly, maintenance, allowPrivate (false দিলে প্রাইভেট চ্যাটে শুধু অ্যাডমিন), maxWarns, expPerMessage, levelUpNotice, logCommands, botStartNotification, disabledCommands, disabledEvents, antiSpam (maxMessages/perSeconds/muteSeconds)।
-ড্যাশবোর্ড বা `/maintenance` থেকে বদলালে সেটা ডাটাবেসে সেভ হয় এবং config.json-কে ওভাররাইড করে।
-
-## ৯. নতুন কমান্ড বানানো
-`commands/hello.js`:
-```js
-module.exports = {
-  config: { name: 'hello', description: 'Say hello', category: 'fun', cooldown: 3 },
-  async run(c) { await c.reply(`Hello ${c.args.join(' ') || 'World'}!`); }
-};
+```text
+╔════════════════════════════════════════════╗
+║        ✦  A D M I N   P R O F I L E  ✦     ║
+╠════════════════════════════════════════════╣
+║ ❖ NAME        ➤  乛 MR JUWEL ࿐              ║
+║ ❖ BOT NAME    ➤  MR JUWEL BOT               ║
+║ ❖ TEAM        ➤  বিডি বট টিম (BD Bot Team)  ║
+║ ❖ STYLE       ➤  Sigma Boy • King           ║
+╠════════════════════════════════════════════╣
+║          Stay Sigma  •  Stay King          ║
+╚════════════════════════════════════════════╝
 ```
-`/reload` দিলে রিস্টার্ট ছাড়াই লোড হয়। `config` এ `role: 1` (গ্রুপ অ্যাডমিন), `role: 2` (বট অ্যাডমিন), `groupOnly`, `usePrefix: false`, `aliases` দেওয়া যায়। বাটনের জন্য `onCallback`, রিপ্লাইয়ের জন্য `onReply`, সব মেসেজের জন্য `onChat`।
+
+<h2 align="center">📞 CONTACT</h2>
+
+<p align="center">
+  <a href="https://wa.me/8801943488192?text=Assalamualaikum%20Admin%20Need%20Help%20Please"><img src="assets/whatsapp.svg" alt="WhatsApp" width="240"/></a>
+  <a href="https://t.me/mrjuwel2025"><img src="assets/telegram.svg" alt="Telegram" width="240"/></a>
+  <a href="https://fb.com/mrjuwel777"><img src="assets/facebook.svg" alt="Facebook" width="240"/></a>
+</p>
+<p align="center">
+  <a href="mailto:mrjuwel315@gmail.com"><img src="assets/gmail.svg" alt="Gmail" width="240"/></a>
+  <a href="https://www.youtube.com/@BdBotTame"><img src="assets/youtube.svg" alt="YouTube" width="240"/></a>
+  <a href="https://m.me/j/bUq30eov7FMa149R/?send_source=gc%3Acopy_invite_link_t"><img src="assets/messenger-group.svg" alt="Messenger Support Group" width="300"/></a>
+</p>
+
+---
+
+<p align="center"><b>© 乛 M𝆠፝֟R ཐི༏ཋྀ JU𝆠፝֟W𝆠፝֟ELꜛཐི༏ཋྀ࿐</b> — v5.5.0<br/>Made with ❤️ by MR JUWEL • বিডি বট টিম (BD Bot Team)</p>
